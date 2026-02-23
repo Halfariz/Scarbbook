@@ -1,0 +1,106 @@
+<!doctype html>
+<!-- Menentukan bahwa dokumen menggunakan HTML5 -->
+
+<html lang="id">
+  <!-- Tag pembuka HTML, lang="id" berarti bahasa halaman adalah Bahasa Indonesia -->
+
+  <head>
+    <!-- Bagian head berisi informasi dan konfigurasi halaman -->
+
+    <meta charset="UTF-8" />
+    <!-- Mengatur encoding karakter menjadi UTF-8 -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Mengatur tampilan agar responsive di perangkat mobile -->
+
+    <title>Login - Portfolio Alfariz</title>
+    <!-- Judul halaman yang muncul di tab browser -->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- Menghubungkan file CSS eksternal bernama style.css -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Menghubungkan framework CSS Bootstrap melalui CDN -->
+  </head>
+
+  <body class="login-page">
+    <!-- Body dengan class "login-page" untuk styling khusus halaman login -->
+
+    <nav class="login-nav">
+      <!-- Elemen navigasi (navbar) -->
+
+      <div class="logo">Logo</div>
+      <!-- Bagian logo pada navbar -->
+
+      <div class="nav-right"></div>
+      <!-- Bagian kanan navbar (kosong, bisa diisi menu atau tombol nanti) -->
+    </nav>
+
+    <div class="wrapper">
+      <!-- Container utama untuk membungkus form login -->
+
+      <form id="formLogin">
+        <!-- Form login dengan id untuk manipulasi JavaScript -->
+
+        <h1>Login</h1>
+        <!-- Judul form -->
+
+        <div class="input-box">
+          <!-- Container untuk input username/email -->
+
+          <input type="text" id="username" placeholder="Email" required />
+          <!-- Input teks untuk email -->
+          <!-- required berarti wajib diisi -->
+
+          <i class="bx bxs-user"></i>
+          <!-- Icon user (biasanya dari library icon seperti Boxicons) -->
+        </div>
+
+        <div class="input-box">
+          <!-- Container untuk input password -->
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required
+          />
+          <!-- Input password (karakter akan disembunyikan) -->
+
+          <i class="bx bxs-lock-alt"></i>
+          <!-- Icon gembok untuk password -->
+        </div>
+
+        <div class="remember-forget">
+          <!-- Bagian untuk opsi remember me dan lupa password -->
+
+          <label><input type="checkbox" /> Remember me</label>
+          <!-- Checkbox untuk menyimpan sesi login -->
+
+          <a href="#">Forgot Password?</a>
+          <!-- Link untuk lupa password (belum diarahkan ke halaman tertentu) -->
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+        <!-- Tombol submit untuk mengirim form -->
+
+        <div class="register-link">
+          <!-- Bagian link pendaftaran -->
+
+          <p>Don't have an account? <a href="#">Register</a></p>
+          <!-- Link untuk menuju halaman registrasi -->
+        </div>
+      </form>
+      <!-- Penutup form -->
+    </div>
+    <!-- Penutup wrapper -->
+
+    <script src="script.js"></script>
+    <!-- Menghubungkan file JavaScript eksternal untuk fungsi login -->
+  </body>
+  <!-- Penutup body -->
+</html>
+<!-- Penutup HTML -->

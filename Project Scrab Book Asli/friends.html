@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Friends - Portofolio Alfariz</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* CSS Dasar: Mengatur tampilan utama halaman agar konsisten dengan Home & Hobby */
+      body {
+        margin: 0;
+        padding: 0;
+        /* Font utama tetap Archivo Black */
+        font-family: "Archivo Black", sans-serif;
+        background-color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      /* NAVIGASI: Bentuknya sama persis dengan halaman-halaman sebelumnya */
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+      }
+
+      .logo {
+        font-size: 2.5rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 15px;
+      }
+
+      /* Gaya tombol biru melengkung (lonjong) */
+      .nav-links a {
+        text-decoration: none;
+        color: white;
+        background-color: #2b44ff;
+        padding: 10px 25px;
+        border-radius: 25px;
+        font-size: 0.9rem;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .nav-links a:hover {
+        background-color: #1a2eb5;
+        text-decoration: none;
+        color: white;
+      }
+
+      /* AREA KONTEN UTAMA */
+      main {
+        flex: 1;
+        padding: 20px 50px;
+      }
+
+      /* Teks Deskripsi sesuai dengan gambar yang kamu kirim */
+      .description-text {
+        font-family: Arial, sans-serif; /* Font bersih untuk paragraf */
+        font-size: 1.5rem;
+        font-weight: normal;
+        margin-bottom: 40px;
+        line-height: 1.2;
+        color: #000;
+      }
+
+      /* Bagian Logo Discord di tengah */
+      .discord-section {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 50px;
+      }
+
+      .discord-logo {
+        width: 110px; /* Ukuran logo disesuaikan dengan gambar */
+        height: auto;
+      }
+
+      /* Grid Foto Teman: Berisi 4 foto sejajar */
+      .friends-grid {
+        display: flex;
+        justify-content: center;
+        gap: 25px; /* Jarak antar foto */
+        flex-wrap: wrap; /* Supaya responsif di layar kecil */
+      }
+
+      /* Mengatur tampilan foto teman agar kotak dan rapi */
+      .friend-photo {
+        width: 210px;
+        height: 210px;
+        object-fit: cover; /* Foto dipotong otomatis agar pas di kotak tanpa gepeng */
+        border-radius: 12px; /* Sudut sedikit tumpul sesuai gambar */
+      }
+
+      /* FOOTER: Tetap di bawah dengan gaya yang tidak berubah */
+      footer {
+        padding: 40px;
+        font-size: 1.1rem;
+        color: #000 !important;
+        text-align: center;
+        font-family: Arial, sans-serif !important;
+      }
+
+      /* Responsif Mobile (Untuk HP) */
+      @media (max-width: 768px) {
+        nav {
+          flex-direction: column;
+          gap: 20px;
+        }
+        .description-text {
+          font-size: 1.1rem;
+          text-align: center;
+        }
+        .friend-photo {
+          width: 160px;
+          height: 160px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">FRIENDS</div>
+      <div class="nav-links">
+        <a href="information.html">Information</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="friends.html">Friends</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="description-text">
+        They are friends I consider like my own family alias Kawan Mabar.<br />
+        We always talk every night, discussing anything, whether it's important
+        or not.
+      </div>
+
+      <div class="discord-section">
+        <img src="discord.png" alt="Discord" class="discord-logo" />
+      </div>
+
+      <div class="friends-grid">
+        <img src="teman1.jpg" alt="Foto Teman 1" class="friend-photo" />
+        <img src="teman2.jpg" alt="Foto Teman 2" class="friend-photo" />
+        <img src="teman3.jpg" alt="Foto Teman 3" class="friend-photo" />
+        <img src="teman4.jpg" alt="Foto Teman 4" class="friend-photo" />
+      </div>
+    </main>
+
+    <footer>Responsi Proyek Pemrograman Web</footer>
+  </body>
+</html>

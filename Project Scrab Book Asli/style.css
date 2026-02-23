@@ -1,0 +1,201 @@
+/* Universal selector: berlaku untuk semua elemen */
+* {
+  margin: 0; /* Menghapus margin default browser */
+  padding: 0; /* Menghapus padding default browser */
+  box-sizing: border-box; /* Agar padding & border tidak menambah ukuran total elemen */
+}
+
+/* Styling body halaman utama */
+body {
+  background-color: #f4f4f4; /* Warna background abu-abu muda */
+  overflow: hidden; /* Menghilangkan scroll */
+  display: flex; /* Mengaktifkan flexbox */
+  justify-content: center; /* Posisi horizontal di tengah */
+  align-items: center; /* Posisi vertikal di tengah */
+  height: 100vh; /* Tinggi penuh sesuai layar */
+}
+
+/* Container utama halaman hero */
+.hero {
+  position: relative; /* Agar elemen absolute di dalamnya mengikuti hero */
+  width: 90%; /* Lebar 90% layar */
+  text-align: center; /* Teks rata tengah */
+}
+
+/* Styling umum untuk semua h1 */
+h1 {
+  font-family: "Arial Black", sans-serif; /* Font tebal */
+  text-transform: uppercase; /* Semua huruf kapital */
+  line-height: 0.85; /* Mengatur jarak antar baris */
+}
+
+/* Baris 1: Kecil dan miring */
+.line-1 {
+  font-size: 8vw; /* Ukuran mengikuti lebar layar */
+  font-family: "Georgia", serif; /* Menggunakan font Georgia */
+  font-style: italic; /* Membuat teks miring */
+  color: #333; /* Warna abu gelap */
+  text-transform: none; /* Tidak kapital semua */
+  margin-bottom: -1vw; /* Mengurangi jarak ke bawah */
+}
+
+/* Baris 2: Besar dan mencolok (Warna Biru) */
+.line-2 {
+  font-size: 12vw; /* Ukuran besar */
+  color: #2b50ff; /* Warna biru */
+  letter-spacing: -5px; /* Mengatur jarak antar huruf */
+  z-index: 2; /* Mengatur lapisan elemen */
+}
+
+/* Baris 3: Sedang */
+.line-3 {
+  font-size: 12vw; /* Ukuran besar */
+  color: #333; /* Warna abu */
+  margin-top: -1vw; /* Mengurangi jarak ke atas */
+}
+
+/* Deskripsi di pojok kiri bawah */
+.hero-desc {
+  position: absolute; /* Posisi absolut relatif ke .hero */
+  bottom: -10vh; /* Jarak dari bawah */
+  left: 0; /* Posisi kiri */
+  text-align: left; /* Rata kiri */
+  font-family: "Courier New", monospace; /* Font monospace */
+  font-size: 1rem; /* Ukuran teks */
+  border-left: 3px solid #2b50ff; /* Garis biru di kiri */
+  padding-left: 15px; /* Jarak teks dari garis */
+}
+
+/* Gaya Tombol Start */
+.btn-start {
+  display: inline-block; /* Agar bisa diberi ukuran & margin */
+  margin-top: 2vw; /* Jarak atas */
+  padding: 15px 60px; /* Jarak dalam tombol */
+  background-color: #2b50ff; /* Warna biru */
+  color: white; /* Warna teks putih */
+  text-decoration: none; /* Menghilangkan garis bawah link */
+  font-family: "Arial Black", sans-serif; /* Font tebal */
+  font-size: 1.2rem; /* Ukuran teks */
+  border-radius: 50px; /* Membuat bentuk lonjong */
+  transition: 0.3s; /* Efek transisi */
+  z-index: 5; /* Lapisan elemen */
+  position: relative; /* Posisi relatif */
+}
+
+/* Efek saat hover pada tombol */
+.btn-start:hover {
+  background-color: #1a36b1; /* Warna biru lebih gelap */
+  transform: scale(1.1); /* Membesar saat disentuh */
+  box-shadow: 0px 10px 20px rgba(43, 80, 255, 0.3); /* Efek bayangan */
+}
+
+/* LOGIN HTML */
+
+/* Pengaturan Khusus Halaman Login */
+.login-page {
+  display: flex; /* Mengaktifkan flexbox */
+  justify-content: center; /* Tengah horizontal */
+  align-items: center; /* Tengah vertikal */
+  min-height: 100vh; /* Minimal setinggi layar */
+  /* Ganti URL di bawah dengan gambar hutan pilihanmu */
+  background: url("https://images.unsplash.com/photo-1616141893496-fbc65370493e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D")
+    no-repeat; /* Tidak diulang */
+  background-size: cover; /* Menutupi seluruh layar */
+  background-position: center; /* Posisi tengah */
+}
+
+/* Navbar di Halaman Login */
+.login-nav {
+  position: fixed; /* Tetap di atas */
+  top: 0; /* Menempel di atas */
+  width: 100%; /* Lebar penuh */
+  padding: 20px 100px; /* Jarak dalam */
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Jarak kiri dan kanan */
+  align-items: center; /* Rata tengah vertikal */
+  z-index: 100; /* Lapisan atas */
+}
+
+.login-nav .logo {
+  font-size: 25px; /* Ukuran teks logo */
+  color: #fff; /* Warna putih */
+  font-weight: 600; /* Ketebalan font */
+}
+
+/* Link navbar */
+.nav-items a {
+  color: #fff; /* Warna putih */
+  text-decoration: none; /* Tanpa garis bawah */
+  margin-left: 20px; /* Jarak antar link */
+  font-weight: 500; /* Ketebalan sedang */
+}
+
+/* Kotak Glassmorphism */
+.wrapper {
+  width: 420px; /* Lebar kotak */
+  background: rgba(255, 255, 255, 0.1); /* Background transparan */
+  border: 2px solid rgba(255, 255, 255, 0.2); /* Border transparan */
+  backdrop-filter: blur(20px); /* Efek blur kaca */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Bayangan */
+  color: #fff; /* Warna teks putih */
+  border-radius: 10px; /* Sudut membulat */
+  padding: 30px 40px; /* Jarak dalam */
+}
+
+.wrapper h1 {
+  font-size: 36px; /* Ukuran judul */
+  text-align: center; /* Rata tengah */
+}
+
+/* Container input */
+.input-box {
+  position: relative; /* Agar icon bisa absolute */
+  width: 100%; /* Lebar penuh */
+  height: 50px; /* Tinggi tetap */
+  margin: 30px 0; /* Jarak atas bawah */
+}
+
+.input-box input {
+  width: 100%; /* Lebar penuh */
+  height: 100%; /* Tinggi penuh */
+  background: transparent; /* Transparan */
+  border: none; /* Tanpa border */
+  outline: none; /* Hilangkan garis saat klik */
+  border-bottom: 2px solid #fff; /* Garis bawah putih */
+  padding: 0 20px 0 5px; /* Jarak dalam */
+  color: #fff; /* Warna teks putih */
+}
+
+.input-box i {
+  position: absolute; /* Posisi absolut */
+  right: 5px; /* Jarak dari kanan */
+  top: 50%; /* Posisi tengah */
+  transform: translateY(-50%); /* Benar-benar di tengah */
+  font-size: 20px; /* Ukuran icon */
+}
+
+.remember-forget {
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Jarak kiri kanan */
+  font-size: 14.5px; /* Ukuran teks kecil */
+  margin: -15px 0 15px; /* Jarak */
+}
+
+.btn {
+  width: 100%; /* Lebar penuh */
+  height: 45px; /* Tinggi tombol */
+  background: #fff; /* Background putih */
+  border: none; /* Tanpa border */
+  outline: none; /* Tanpa outline */
+  border-radius: 5px; /* Sudut membulat */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Bayangan */
+  cursor: pointer; /* Cursor jadi pointer */
+  font-size: 16px; /* Ukuran teks */
+  color: #333; /* Warna teks */
+  font-weight: 600; /* Tebal */
+}
+
+.register-link {
+  text-align: center; /* Rata tengah */
+  margin-top: 20px; /* Jarak atas */
+}
